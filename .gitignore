@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+test-results/
+playwright-report/
+coverage/
+.vite/
+*.tsbuildinfo
+.DS_Store
+*.log
+.agent-done

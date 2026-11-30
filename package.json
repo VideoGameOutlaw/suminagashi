@@ -1,0 +1,25 @@
+{
+  "name": "suminagashi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A browser studio for paper marbling with exact, area-preserving maps.",
+  "scripts": {
+    "dev": "vite --port 5210",
+    "build": "vite build",
+    "preview": "vite preview --port 5210",
+    "test": "node --test \"test/*.test.ts\"",
+    "test:browser": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "shots": "node scripts/shots.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.0",
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3",
+    "vite": "^7.2.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
